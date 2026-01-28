@@ -1,8 +1,8 @@
 {
   "name": "boilerplate-express",
   "version": "1.0.0",
-  "description": "",
-  "main": "src/server.ts",
+  "description": "High-concurrency Express.js boilerplate following Clean Architecture principles.",
+  "main": "dist/server.js",
   "scripts": {
     "start": "node -r tsconfig-paths/register dist/server.js",
     "dev": "ts-node-dev -r tsconfig-paths/register --respawn --transpile-only src/server.ts",
